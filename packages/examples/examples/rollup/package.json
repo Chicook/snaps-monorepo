@@ -14,7 +14,7 @@
     "snap.manifest.json"
   ],
   "scripts": {
-    "build": "rollup --config",
+    "build": "node init && rollup --config",
     "clean": "rimraf 'dist/*'",
     "serve": "concurrently \"rollup --config --watch\" \"mm-snap serve\""
   },

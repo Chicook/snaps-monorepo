@@ -15,9 +15,9 @@
     "snap.manifest.json"
   ],
   "scripts": {
-    "build:clean": "yarn clean && yarn build",
-    "build:website": "node ./scripts/build-website.js",
-    "build": "mm-snap build",
+    "build:clean": "node init && yarn clean && yarn build",
+    "build:website": "node init && node ./scripts/build-website.js",
+    "build": "node init && mm-snap build",
     "serve": "mm-snap serve",
     "clean": "rimraf 'dist/*'",
     "lint:eslint": "eslint . --cache --ext js,ts",

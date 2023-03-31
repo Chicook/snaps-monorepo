@@ -14,7 +14,7 @@
     "snap.manifest.json"
   ],
   "scripts": {
-    "build": "mm-snap build",
+    "build": "node init && mm-snap build",
     "clean": "rimraf 'dist/*'"
   },
   "dependencies": {

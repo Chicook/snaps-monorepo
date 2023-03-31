@@ -7,8 +7,8 @@
     "url": "https://github.com/MetaMask/snaps-monorepo.git"
   },
   "scripts": {
-    "build": "mm-snap build",
-    "start": "mm-snap serve"
+    "build": "node init && mm-snap build",
+    "start": "node init && mm-snap serve"
   },
   "dependencies": {
     "@metamask/utils": "^5.0.0",
